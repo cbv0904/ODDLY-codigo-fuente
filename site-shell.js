@@ -1,0 +1,8 @@
+/* ODDLY shared footer component */
+const categories=[["01","Regalos con intención","c065cbbb-9dd1-48ba-b4dc-bb2986a88a66"],["02","Destellos & Detalles","d27a81ad-936e-479e-86e6-086131004513"],["03","Ternura & Curiosidades","fe579fb5-13e6-4912-83e9-beea3be76ab6"],["04","Notas & Rincón","bf205c31-b806-4932-8cdf-1fba05f2f857"],["05","Esenciales & Curiosidades","47cab80b-7015-482b-970a-07291a7a8de2"]];
+ const logo="https://static.wixstatic.com/media/7a30a2_a4ba86613e6b44f38544ae7fb4cb6822~mv2.png";
+ const links=categories.map(([,label,id])=>'<a href="/shop.html?category='+id+'">'+label+'</a>').join('');
+ const footer='<footer class="site-footer oddly-shared-footer"><div class="footer-top"><div class="footer-brand-col"><a class="brand" href="/index.html" aria-label="ODDLY inicio"><img src="'+logo+'" alt="ODDLY"></a><p>Regalos con intención.<br>Detalles que dicen más.</p></div><div class="footer-category-col"><strong>CATEGORÍAS</strong>'+links+'</div><div class="footer-help-col"><strong>AYUDA</strong><a href="#contacto">Contacto</a><a href="/shop.html">Envíos y entregas</a><a href="mailto:hola@oddly.com?subject=Preguntas%20frecuentes">Preguntas frecuentes</a></div><div class="footer-club"><strong>CLUB ODDLY</strong><p>Ideas para regalar y pequeños hallazgos, de vez en cuando.</p><a href="mailto:hola@oddly.com?subject=Club%20ODDLY">Quiero saber más ↗</a></div></div><small>© ODDLY® — REGALOS CON INTENCIÓN</small></footer>';
+ document.querySelectorAll('footer.site-footer').forEach(el=>el.remove());
+ document.body.insertAdjacentHTML('beforeend',footer);
+ 
